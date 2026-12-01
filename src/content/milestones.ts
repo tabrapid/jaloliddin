@@ -19,4 +19,17 @@ export const milestones: (Milestone & { category?: Milestone["title"] })[] = [
     category: { en: "Science festivals", uz: "Ilmiy festivallar" },
     href: "/awards/nauka-0-bloodchain",
   },
+  {
+    date: "2026-03",
+    title: {
+      en: "National Top 10 — Ixtirochilikka qadam",
+      uz: "Respublika kuchli o‘ntaligi — Ixtirochilikka qadam",
+    },
+    detail: {
+      en: "Bloodchain · UZS 61,800,000 in project funding",
+      uz: "Bloodchain · loyiha uchun 61 800 000 so‘m",
+    },
+    category: { en: "Invention competitions", uz: "Ixtirochilik tanlovlari" },
+    href: "/awards/ixtirochilikka-qadam-bloodchain",
+  },
 ];

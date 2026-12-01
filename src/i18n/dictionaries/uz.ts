@@ -25,6 +25,7 @@ export const uz: Dictionary = {
     about: "Men haqimda",
     lab: "Laboratoriya",
     writing: "Maqolalar",
+    achievements: "Yutuqlar",
     contact: "Aloqa",
     menu: "Menyu",
     closeMenu: "Menyuni yopish",

@@ -144,8 +144,8 @@ export default async function NaukaAwardPage({
 
   return (
     <article className="mx-auto w-full max-w-6xl px-5 pb-24 pt-16 sm:px-8 sm:pt-24">
-      <LocaleLink locale={lang} href="/writing" className="mb-6 inline-block text-ink-2 hover:underline">
-        ← {dict.writingPage.backToWriting}
+      <LocaleLink locale={lang} href="/awards" className="mb-6 inline-block text-ink-2 hover:underline">
+        ← {dict.nav.achievements}
       </LocaleLink>
       <header className="relative overflow-hidden rounded-[2rem] border border-line bg-surface p-7 sm:p-12">
         <div aria-hidden="true" className="pointer-events-none absolute -right-16 -top-24 size-80 rounded-full bg-amber-400/15 blur-3xl" />

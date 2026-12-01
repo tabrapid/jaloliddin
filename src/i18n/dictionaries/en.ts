@@ -24,6 +24,7 @@ export const en = {
     about: "About",
     lab: "Lab",
     writing: "Writing",
+    achievements: "Achievements",
     contact: "Contact",
     menu: "Menu",
     closeMenu: "Close menu",

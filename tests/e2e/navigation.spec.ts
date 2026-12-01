@@ -9,6 +9,8 @@ const pages = [
   { path: "/en/lab", title: /^Lab — Jaloliddin$/ },
   { path: "/en/lab/binary-search", title: /^Binary search, step by step — Jaloliddin$/ },
   { path: "/en/writing", title: /^Writing — Jaloliddin$/ },
+  { path: "/en/awards", title: /^Achievements — Jaloliddin$/ },
+  { path: "/uz/awards", title: /^Yutuqlar — Jaloliddin$/ },
   { path: "/en/contact", title: /^Contact — Jaloliddin$/ },
   { path: "/uz", title: /Jaloliddin/ },
   { path: "/uz/work/bloodchain", title: /^Bloodchain — Jaloliddin$/ },
@@ -93,7 +95,9 @@ test("SEO files are served", async ({ request }) => {
   expect(robots.status()).toBe(200);
   expect(await robots.text()).toContain("Disallow: /");
   const sitemap = await request.get("/sitemap.xml");
-  expect(await sitemap.text()).toContain("/uz/work/bloodchain");
+  const sitemapXml = await sitemap.text();
+  expect(sitemapXml).toContain("/uz/work/bloodchain");
+  expect(sitemapXml).toContain("/uz/awards/ixtirochilikka-qadam-bloodchain");
   const og = await request.get("/en/opengraph-image");
   expect(og.headers()["content-type"]).toBe("image/png");
 });
